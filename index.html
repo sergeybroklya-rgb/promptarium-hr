@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Promptarium — HR-комплект</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23f5f5f5'/%3E%3Cpath d='M12 3l1.8 6.2L20 11l-6.2 1.8L12 19l-1.8-6.2L4 11l6.2-1.8z' fill='%23080808'/%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
   --bg:#050505;--shell:#0b0b0b;--panel:#131313;--panel2:#1a1a1a;
   --line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.16);
   --ink:#f5f5f5;--mut:#a3a3a3;--mut2:#6f6f6f;
-  --fb:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter',sans-serif;
+  --fb:'Onest',-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',sans-serif;
 }
 html,body{height:100%}
 body{font-family:var(--fb);background:var(--bg);color:var(--ink);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow:hidden}
@@ -29,7 +29,7 @@ a{color:#e5e5e5;text-decoration:none}
 .s-logo{display:flex;align-items:center;gap:11px;padding:20px 20px 18px;border-bottom:1px solid var(--line)}
 .s-logo .mk{width:34px;height:34px;border-radius:10px;background:#f5f5f5;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .s-logo .mk svg{width:17px;height:17px}
-.s-logo .nm{font-weight:800;font-size:15.5px;letter-spacing:-.01em;line-height:1.15}
+.s-logo .nm{font-weight:700;font-size:15.5px;letter-spacing:-.01em;line-height:1.15}
 .s-logo .nm small{display:block;font-weight:500;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut2)}
 .s-nav{flex:1;overflow-y:auto;padding:12px 12px 16px}
 .s-group{font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mut2);padding:16px 10px 7px}
@@ -49,7 +49,7 @@ a{color:#e5e5e5;text-decoration:none}
 .m-head{padding:24px 30px 18px;border-bottom:1px solid var(--line);display:flex;align-items:flex-start;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .m-head .l{min-width:0}
 .ws-tag{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);background:var(--panel2);border:1px solid var(--line2);border-radius:6px;padding:3px 10px;margin-bottom:10px}
-.ws-title{font-size:clamp(22px,2.4vw,29px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.ws-title{font-size:clamp(22px,2.4vw,29px);font-weight:700;letter-spacing:-.02em;line-height:1.15}
 .ws-desc{color:var(--mut);font-size:13px;margin-top:6px;max-width:520px}
 .m-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:11px;font-weight:600;font-size:13px;transition:all .2s;line-height:1.2;text-align:center;cursor:pointer;border:none;white-space:nowrap}
@@ -108,7 +108,7 @@ a{color:#e5e5e5;text-decoration:none}
 .mclose{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:10px;border:1px solid var(--line);color:var(--mut);font-size:14px;display:flex;align-items:center;justify-content:center;transition:all .2s;background:var(--panel)}
 .mclose:hover{color:#fff;border-color:var(--line2);transform:rotate(90deg)}
 .mtag{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mut2);margin-bottom:10px}
-.mtitle{font-size:20px;font-weight:800;margin-bottom:6px;padding-right:40px}
+.mtitle{font-size:20px;font-weight:700;margin-bottom:6px;padding-right:40px}
 .mdesc{color:var(--mut);font-size:13.5px;margin-bottom:18px}
 .dtabs{display:flex;gap:6px;margin:14px 0 12px;flex-wrap:wrap}
 .dtab{padding:9px 15px;font-size:12.5px;color:var(--mut);background:var(--panel2);border:1px solid var(--line);border-radius:9px}
@@ -235,12 +235,12 @@ a{color:#e5e5e5;text-decoration:none}
 /* главный экран */
 #home{display:none;flex:1;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 30px;gap:0}
 .h-kicker{font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mut2);margin-bottom:16px}
-.h-title{font-size:clamp(26px,3.4vw,40px);font-weight:800;letter-spacing:-.02em;line-height:1.12;max-width:640px}
+.h-title{font-size:clamp(26px,3.4vw,40px);font-weight:700;letter-spacing:-.02em;line-height:1.12;max-width:640px}
 .h-title .w{background:#f5f5f5;color:#0a0a0a;border-radius:8px;padding:0 12px;white-space:nowrap}
 .h-sub{color:var(--mut);font-size:14.5px;max-width:480px;margin:16px auto 0;line-height:1.65}
 .h-stats{display:flex;gap:12px;margin:30px 0;flex-wrap:wrap;justify-content:center}
 .h-stat{border:1px solid var(--line2);border-radius:14px;padding:16px 22px;background:var(--panel);min-width:130px}
-.h-stat .v{font-size:24px;font-weight:800;letter-spacing:-.02em}
+.h-stat .v{font-size:24px;font-weight:700;letter-spacing:-.02em}
 .h-stat .k{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut2);margin-top:4px}
 .h-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 .h-hint{margin-top:22px;font-size:12px;color:var(--mut2)}
@@ -254,7 +254,7 @@ body{padding:0}
 /* ===== ВИД РАЗДЕЛА ===== */
 #section{display:none;flex:1;overflow-y:auto;padding:30px 34px}
 .sec-head{margin-bottom:22px}
-.sec-title{font-size:clamp(22px,2.6vw,30px);font-weight:800;letter-spacing:-.02em}
+.sec-title{font-size:clamp(22px,2.6vw,30px);font-weight:700;letter-spacing:-.02em}
 .sec-sub{color:var(--mut2);font-size:12.5px;margin-top:6px;letter-spacing:.06em;text-transform:uppercase}
 .sec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
 .pc{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;cursor:pointer;display:flex;flex-direction:column;gap:10px;transition:all .22s;animation:tin .4s ease both}
@@ -312,7 +312,7 @@ body{padding:0}
 .dash-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}
 @media(max-width:1100px){.dash-stats{grid-template-columns:repeat(2,1fr)}}
 .d-stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
-.d-stat .v{font-size:28px;font-weight:800;letter-spacing:-.02em}
+.d-stat .v{font-size:28px;font-weight:700;letter-spacing:-.02em}
 .d-stat .k{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut2);margin-top:5px}
 .dash-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:900px){.dash-grid{grid-template-columns:1fr}}
@@ -372,7 +372,7 @@ body{padding:0}
 .hm-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}
 @media(max-width:760px){.hm-steps{grid-template-columns:1fr}}
 .hm-step{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:16px 18px;position:relative}
-.hm-step .n{position:absolute;top:14px;right:16px;font-size:13px;font-weight:800;color:var(--mut2)}
+.hm-step .n{position:absolute;top:14px;right:16px;font-size:13px;font-weight:700;color:var(--mut2)}
 .hm-step b{display:block;font-size:14px;font-weight:700;margin-bottom:4px;padding-right:30px}
 .hm-step p{font-size:11.5px;color:var(--mut2)}
 .hm-cols{display:grid;grid-template-columns:1.25fr .9fr;gap:14px;align-items:start}
@@ -394,7 +394,7 @@ body{padding:0}
 .hm-demo .btn{width:100%}
 .hm-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
 .hm-metrics>div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
-.hm-metrics b{display:block;font-size:15px;font-weight:800;letter-spacing:-.01em}
+.hm-metrics b{display:block;font-size:15px;font-weight:700;letter-spacing:-.01em}
 .hm-metrics span{font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut2);margin-top:3px;display:block}
 @media(max-width:900px){#home{padding:20px 16px}}
 
@@ -402,7 +402,7 @@ body{padding:0}
 /* ===== НАСТРОЙКИ ===== */
 .s-user{display:flex;align-items:center;gap:10px;padding:13px 16px;border-top:1px solid var(--line);cursor:pointer;transition:background .15s}
 .s-user:hover{background:var(--panel2)}
-.su-av{width:32px;height:32px;border-radius:50%;background:#f5f5f5;color:#0a0a0a;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.su-av{width:32px;height:32px;border-radius:50%;background:#f5f5f5;color:#0a0a0a;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .su-name{flex:1;font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .su-out{font-size:11px;font-weight:600;color:var(--mut2);border:1px solid var(--line2);border-radius:8px;padding:5px 10px;transition:all .15s;background:none;cursor:pointer}
 .su-out:hover{color:var(--ink);border-color:var(--mut)}
@@ -434,13 +434,13 @@ body{padding:0}
 /* ===== AI-ЧАТ ===== */
 #ai{display:none;flex:1;flex-direction:column;overflow:hidden}
 .ai-top{padding:20px 30px 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:14px}
-.ai-title{font-size:19px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.ai-title{font-size:19px;font-weight:700;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
 .ai-badge{font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--panel2);border:1px solid var(--line2);border-radius:6px;padding:3px 8px;color:var(--mut)}
 .ai-sub{font-size:12px;color:var(--mut2);margin-top:3px}
 .ai-msgs{flex:1;overflow-y:auto;padding:24px 30px;display:flex;flex-direction:column;gap:14px}
 .ai-m{display:flex;gap:10px;align-items:flex-end;animation:tin .25s ease}
 .ai-m.u{justify-content:flex-end}
-.ai-av{width:30px;height:30px;border-radius:50%;background:#f5f5f5;color:#0a0a0a;display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;font-weight:800}
+.ai-av{width:30px;height:30px;border-radius:50%;background:#f5f5f5;color:#0a0a0a;display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;font-weight:700}
 .ai-bub{max-width:min(560px,82%);padding:13px 17px;font-size:13.5px;line-height:1.65;border-radius:16px}
 .ai-m.b .ai-bub{background:var(--panel2);border:1px solid var(--line);border-bottom-left-radius:5px;color:var(--ink)}
 .ai-m.u .ai-bub{background:#f5f5f5;color:#0a0a0a;border-bottom-right-radius:5px}
@@ -502,7 +502,7 @@ body{padding:0}
 .b-item:hover{border-color:rgba(255,255,255,.4)}
 .b-item.armed{border-color:#f5f5f5;box-shadow:0 0 0 2px rgba(255,255,255,.25)}
 .b-item:active{cursor:grabbing}
-.b-x{position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;background:#f5f5f5;color:#0a0a0a;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .15s;cursor:pointer;z-index:3}
+.b-x{position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;background:#f5f5f5;color:#0a0a0a;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .15s;cursor:pointer;z-index:3}
 .b-item:hover .b-x{opacity:1}
 .bt-txt{font-size:12.5px;line-height:1.55;color:var(--ink);white-space:pre-wrap;word-break:break-word}
 .b-hint{font-size:9px;color:var(--mut2);margin-top:8px;opacity:0;transition:opacity .15s}
@@ -517,7 +517,7 @@ body{padding:0}
 .hg-greet-row{display:flex;align-items:baseline;gap:12px;margin-bottom:10px}
 .hg-greet{font-size:12px;font-weight:600;color:var(--mut2);letter-spacing:.06em;text-transform:uppercase}
 .hg-date{font-size:12px;color:var(--mut2)}
-.hg-title{font-size:clamp(26px,3.2vw,38px);font-weight:800;letter-spacing:-.025em;line-height:1.1}
+.hg-title{font-size:clamp(26px,3.2vw,38px);font-weight:700;letter-spacing:-.015em;line-height:1.12}
 .hg-sub{color:var(--mut);font-size:14px;margin-top:10px;max-width:520px}
 .hg-actions{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-bottom:26px}
 @media(max-width:1100px){.hg-actions{grid-template-columns:repeat(3,1fr)}}
@@ -546,7 +546,7 @@ body{padding:0}
 .hg-empty{font-size:12px;color:var(--mut2);text-align:center;padding:20px;border:1px dashed var(--line2);border-radius:12px;line-height:1.6}
 .hg-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
 .hg-stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px;text-align:center}
-.hg-stat b{display:block;font-size:18px;font-weight:800;letter-spacing:-.01em}
+.hg-stat b{display:block;font-size:18px;font-weight:700;letter-spacing:-.01em}
 .hg-stat span{font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut2);margin-top:3px;display:block}
 .hg-tip{margin-top:14px;background:var(--panel);border:1px solid var(--line);border-left:3px solid #f5f5f5;border-radius:12px;padding:14px 16px}
 .hg-tip b{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut2);display:block;margin-bottom:7px}
@@ -598,7 +598,7 @@ body{padding:0}
 
 /* профиль в настройках */
 .set-prof{display:flex;gap:14px;align-items:center;margin-bottom:14px}
-.sp-av{position:relative;width:64px;height:64px;border-radius:50%;background:#f5f5f5;color:#0a0a0a;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;cursor:pointer;flex-shrink:0;overflow:hidden;border:2px dashed transparent;transition:border-color .15s}
+.sp-av{position:relative;width:64px;height:64px;border-radius:50%;background:#f5f5f5;color:#0a0a0a;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700;cursor:pointer;flex-shrink:0;overflow:hidden;border:2px dashed transparent;transition:border-color .15s}
 .sp-av:hover{border-color:var(--line2)}
 .sp-av img{width:100%;height:100%;object-fit:cover;border-radius:50%;position:absolute;inset:0}
 .sp-av-hint{position:absolute;bottom:-2px;left:50%;transform:translateX(-50%);font-size:8px;letter-spacing:.1em;text-transform:uppercase;background:#0a0a0a;color:#f5f5f5;border-radius:99px;padding:2px 8px;opacity:0;transition:opacity .15s;z-index:2}
@@ -634,6 +634,154 @@ body.compact .h-stat{padding:10px 16px}
 #m-set .modal::-webkit-scrollbar-track{background:transparent}
 #m-set .modal::-webkit-scrollbar-thumb{background:rgba(255,255,255,.22);border-radius:99px}
 #m-set .modal::-webkit-scrollbar-thumb:hover{background:rgba(255,255,255,.4)}
+
+/* вкладки результата */
+.res-tabs{display:flex;gap:2px;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:3px}
+.res-tab{padding:6px 14px;font-size:11px;font-weight:600;color:var(--mut2);border-radius:7px;transition:all .15s}
+.res-tab.on{background:#f5f5f5;color:#0a0a0a}
+.pv-pane{flex:1;display:flex;flex-direction:column;overflow:hidden;min-height:0}
+#pane-prompt #pv{flex:1}
+.pv-doc{flex:1;overflow-y:auto;padding:22px;background:#0d0d0d;margin:0;font-size:12.5px;line-height:1.8;color:var(--ink);white-space:pre-wrap;word-break:break-word}
+.pv-doc .pv-doc-hint{color:var(--mut2);font-size:12px;line-height:1.6}
+.doc-dl{display:flex;gap:8px;padding:14px 22px;border-top:1px solid var(--line);flex-wrap:wrap}
+.doc-dl .btn{flex:1;min-width:110px}
+@media(max-width:900px){.doc-dl .btn{min-width:90px;font-size:11.5px;padding:11px 10px}}
+
+
+.set-aikey input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line2);background:#0e0e0e;color:var(--ink);font-size:13px;outline:none;margin-bottom:8px;font-family:var(--fb)}
+.set-aikey input:focus{border-color:#f5f5f5}
+.doc-dl #btn-improve{background:#f5f5f5}
+.doc-dl #btn-improve:disabled{opacity:.6;cursor:wait}
+
+
+/* переключатель режимов */
+.ws-modes{display:flex;gap:2px;background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:3px;margin-bottom:20px;width:fit-content}
+.ws-mode{display:flex;align-items:center;gap:8px;padding:9px 16px;font-size:12.5px;font-weight:600;color:var(--mut2);border-radius:8px;transition:all .15s}
+.ws-mode svg{width:14px;height:14px}
+.ws-mode:hover{color:var(--ink)}
+.ws-mode.on{background:#f5f5f5;color:#0a0a0a}
+@media(max-width:640px){.ws-modes{width:100%}.ws-mode{flex:1;justify-content:center}}
+/* свободное описание */
+.free-box label{display:block;font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mut2);margin-bottom:8px}
+.free-box textarea{width:100%;min-height:180px;resize:vertical;padding:14px 16px;border-radius:13px;border:1px solid var(--line2);background:#0e0e0e;color:var(--ink);font-size:14.5px;line-height:1.65;outline:none;font-family:var(--fb);margin-bottom:12px}
+.free-box textarea:focus{border-color:#f5f5f5}
+.free-box .btn{width:100%}
+.free-box .btn:disabled{opacity:.6;cursor:wait}
+.free-note{font-size:11px;color:var(--mut2);margin-top:10px;line-height:1.6;text-align:center}
+
+
+/* кнопки скачивания: без обрезки */
+
+
+/* кнопки скачивания: сетка 2x2, никаких обрезок */
+.doc-dl{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;flex-wrap:unset!important}
+.doc-dl .btn{flex:unset!important;min-width:0!important;padding:12px 10px!important;font-size:12px;white-space:nowrap}
+@media(max-width:520px){.doc-dl{grid-template-columns:1fr 1fr}}
+
+
+
+
+/* тонкий слайдер в воронке */
+.d-fval{margin-left:auto;font-size:12.5px;font-weight:800;color:#f5f5f5;font-variant-numeric:tabular-nums}
+.d-frange{-webkit-appearance:none;appearance:none;width:100%;height:18px;background:transparent;outline:none;cursor:pointer;margin:0}
+.d-frange::-webkit-slider-runnable-track{height:4px;border-radius:99px;background:linear-gradient(90deg,#f5f5f5 var(--p,50%),var(--panel2) var(--p,50%))}
+.d-frange::-webkit-slider-thumb{-webkit-appearance:none;width:15px;height:15px;border-radius:50%;background:#f5f5f5;margin-top:-5.5px;box-shadow:0 2px 8px rgba(0,0,0,.5);transition:transform .15s}
+.d-frange:hover::-webkit-slider-thumb{transform:scale(1.2)}
+.d-frange::-moz-range-track{height:4px;border-radius:99px;background:var(--panel2)}
+.d-frange::-moz-range-progress{height:4px;border-radius:99px;background:#f5f5f5}
+.d-frange::-moz-range-thumb{width:15px;height:15px;border:none;border-radius:50%;background:#f5f5f5;box-shadow:0 2px 8px rgba(0,0,0,.5)}
+.d-frow{margin-bottom:16px}
+.d-finfo{display:flex;align-items:baseline;gap:8px;margin-bottom:7px}
+
+
+/* тонкие стильные скроллбары во всех панелях */
+#dash,#section,#cal,.ws-col,.ai-msgs,#home,.s-nav,.doc-dl{scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.22) transparent}
+#dash::-webkit-scrollbar,#section::-webkit-scrollbar,#cal::-webkit-scrollbar,.ws-col::-webkit-scrollbar,.ai-msgs::-webkit-scrollbar,#home::-webkit-scrollbar,.s-nav::-webkit-scrollbar{width:5px;height:5px}
+#dash::-webkit-scrollbar-track,#section::-webkit-scrollbar-track,#cal::-webkit-scrollbar-track,.ws-col::-webkit-scrollbar-track,.ai-msgs::-webkit-scrollbar-track,#home::-webkit-scrollbar-track,.s-nav::-webkit-scrollbar-track{background:transparent}
+#dash::-webkit-scrollbar-thumb,#section::-webkit-scrollbar-thumb,#cal::-webkit-scrollbar-thumb,.ws-col::-webkit-scrollbar-thumb,.ai-msgs::-webkit-scrollbar-thumb,#home::-webkit-scrollbar-thumb,.s-nav::-webkit-scrollbar-thumb{background:rgba(255,255,255,.2);border-radius:99px}
+#dash::-webkit-scrollbar-thumb:hover,#section::-webkit-scrollbar-thumb:hover,#cal::-webkit-scrollbar-thumb:hover,.ws-col::-webkit-scrollbar-thumb:hover,.ai-msgs::-webkit-scrollbar-thumb:hover,#home::-webkit-scrollbar-thumb:hover,.s-nav::-webkit-scrollbar-thumb:hover{background:rgba(255,255,255,.4)}
+.board-wrap{scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.22) transparent}
+.board-wrap::-webkit-scrollbar{width:5px;height:5px}
+.board-wrap::-webkit-scrollbar-track{background:transparent}
+.board-wrap::-webkit-scrollbar-thumb{background:rgba(255,255,255,.2);border-radius:99px}
+
+
+/* ===== КАЛЕНДАРЬ ===== */
+#cal{display:none;flex:1;overflow-y:auto;padding:30px 34px}
+.cal-nav{display:flex;gap:6px}
+.cal-navb{width:38px;height:38px;border-radius:10px;border:1px solid var(--line2);background:var(--panel);color:var(--ink);font-size:14px;transition:all .15s}
+.cal-navb:hover{border-color:#f5f5f5}
+.cal-form{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.cal-form input,.cal-form select{padding:11px 13px;border-radius:10px;border:1px solid var(--line2);background:#0e0e0e;color:var(--ink);font-size:13px;outline:none;font-family:var(--fb)}
+.cal-form input:focus,.cal-form select:focus{border-color:#f5f5f5}
+.cal-form input[type=date]{color-scheme:dark}
+.cal-form input[type=time]{color-scheme:dark}
+.cal-form #cal-title{flex:1;min-width:200px}
+.cal-form .btn{padding:11px 20px;font-size:12.5px}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal-wd{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut2);text-align:center;padding:8px 0}
+.cal-day{min-height:88px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 9px;cursor:pointer;transition:border-color .15s;display:flex;flex-direction:column;gap:4px;overflow:hidden}
+.cal-day:hover{border-color:rgba(255,255,255,.35)}
+.cal-day.empty{background:transparent;border-color:transparent;cursor:default}
+.cal-day.today{border-color:#f5f5f5;box-shadow:inset 0 0 0 1px #f5f5f5}
+.cal-dn{font-size:12px;font-weight:700;color:var(--mut)}
+.cal-day.today .cal-dn{color:#fff}
+.cal-ev{font-size:9.5px;line-height:1.35;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:3px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.cal-ev.t-Собеседование{border-color:rgba(255,255,255,.4)}
+.cal-ev.t-Дедлайн{border-style:dashed}
+.cal-ev.more{color:var(--mut2);border:none;background:none;font-size:9px}
+@media(max-width:900px){.cal-day{min-height:64px}.cal-ev{display:none}.cal-day.has::after{content:"";width:6px;height:6px;border-radius:50%;background:#f5f5f5}}
+.cal-upcoming{display:flex;flex-direction:column;gap:8px}
+.cal-urow{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 15px}
+.cal-udate{font-weight:800;font-size:14px;font-variant-numeric:tabular-nums;width:44px}
+.cal-utime{font-size:12px;color:var(--mut2);width:44px}
+.cal-utype{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line2);border-radius:6px;padding:3px 8px;white-space:nowrap}
+.cal-utitle{flex:1;font-size:13px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cal-udel{color:var(--mut2);background:none;border:none;font-size:12px;padding:4px 7px;border-radius:6px;cursor:pointer;flex-shrink:0}
+.cal-udel:hover{color:#fff;background:var(--panel2)}
+@media(max-width:900px){#cal{padding:20px 16px}}
+
+
+/* калькулятор оффера */
+#calc{display:none;flex:1;overflow-y:auto;padding:30px 34px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.22) transparent}
+#calc::-webkit-scrollbar{width:5px}
+#calc::-webkit-scrollbar-track{background:transparent}
+#calc::-webkit-scrollbar-thumb{background:rgba(255,255,255,.2);border-radius:99px}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:820px){.calc-grid{grid-template-columns:1fr}}
+.calc-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.calc-ch{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mut2);margin-bottom:16px}
+.calc-card label{display:block;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mut2);margin:12px 0 6px}
+.calc-card label:first-of-type{margin-top:0}
+.calc-card input{width:100%;padding:12px 14px;border-radius:11px;border:1px solid var(--line2);background:#0e0e0e;color:var(--ink);font-size:15px;outline:none;font-family:var(--fb);font-variant-numeric:tabular-nums}
+.calc-card input:focus{border-color:#f5f5f5}
+.calc-res{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.calc-res b{display:block;font-size:15px;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.calc-res span{font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut2);margin-top:3px;display:block}
+.calc-delta{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:14px;background:var(--panel);border:1px dashed var(--line2);border-radius:14px;padding:16px 20px;font-size:13px;color:var(--mut)}
+.calc-delta-val{font-size:19px;font-weight:800;letter-spacing:-.01em}
+.calc-delta-val.pos{color:#fff}
+.calc-delta-val.neg{color:var(--mut)}
+/* архив */
+#arch{display:none;flex:1;overflow-y:auto;padding:30px 34px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.22) transparent}
+#arch::-webkit-scrollbar{width:5px}
+#arch::-webkit-scrollbar-track{background:transparent}
+#arch::-webkit-scrollbar-thumb{background:rgba(255,255,255,.2);border-radius:99px}
+#arch-list{display:flex;flex-direction:column;gap:8px}
+.arch-row{display:flex;align-items:center;gap:13px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 15px}
+.arch-type{font-size:9.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line2);border-radius:6px;padding:3px 9px;white-space:nowrap;color:var(--mut)}
+.arch-text{flex:1;font-size:13px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.arch-date{font-size:11px;color:var(--mut2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.arch-btn{padding:8px 14px;font-size:11.5px;flex-shrink:0}
+@media(max-width:900px){#calc,#arch{padding:20px 16px}}
+
+
+/* галерея задач в AI-чате */
+.ai-tasks{display:flex;gap:7px;flex-wrap:wrap;padding:14px 30px 4px}
+.ai-task{padding:8px 14px;font-size:11.5px;font-weight:600;color:var(--mut);background:var(--panel);border:1px solid var(--line);border-radius:99px;transition:all .15s;cursor:pointer;white-space:nowrap}
+.ai-task:hover{color:#fff;border-color:rgba(255,255,255,.4);transform:translateY(-1px)}
+@media(max-width:900px){.ai-tasks{padding:12px 16px 4px}}
+
 </style>
 <base target="_blank">
 </head>
@@ -701,6 +849,14 @@ body.compact .h-stat{padding:10px 16px}
         </div>
       </div>
       <div class="ai-msgs" id="ai-msgs"></div>
+      <div class="ai-tasks" id="ai-tasks">
+          <button class="ai-task" onclick="aiTask('Составить вопросы для собеседования на позицию ')">Вопросы на собеседование</button>
+          <button class="ai-task" onclick="aiTask('Сгенерируй тестовое задание для вакансии ')">Тестовое задание</button>
+          <button class="ai-task" onclick="aiTask('Напиши ответ кандидату: ')">Ответ кандидату</button>
+          <button class="ai-task" onclick="aiTask('Составь питч компании. Факты: ')">Питч компании</button>
+          <button class="ai-task" onclick="aiTask('Придумай 5 вариантов заголовка для вакансии ')">Заголовки вакансии</button>
+          <button class="ai-task" onclick="aiTask('Напиши пост о вакансии для Telegram-канала: ')">Пост в соцсети</button>
+      </div>
       <div class="ai-file" id="ai-file" style="display:none"></div>
       <div class="ai-input">
         <label class="ai-clip" title="Прикрепить файл">
@@ -720,6 +876,86 @@ body.compact .h-stat{padding:10px 16px}
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
         </button>
       </div>
+    </div>
+
+    <div id="cal">
+      <div class="sec-head">
+        <h2 class="sec-title" id="cal-title-m">Декабрь 2026</h2>
+        <div class="sec-sub">клик по дню: добавить событие</div>
+        <div class="cal-nav">
+          <button class="cal-navb" onclick="calNav(-1)">←</button>
+          <button class="cal-navb" onclick="calNav(1)">→</button>
+        </div>
+      </div>
+      <div class="cal-form">
+        <input type="date" id="cal-date">
+        <input type="time" id="cal-time">
+        <input type="text" id="cal-title" placeholder="Собеседование, встреча, дедлайн…" maxlength="80">
+        <select id="cal-type">
+          <option>Собеседование</option>
+          <option>Встреча</option>
+          <option>Дедлайн</option>
+          <option>Звонок</option>
+          <option>Другое</option>
+        </select>
+        <button class="btn btn-white" onclick="calAdd()">Добавить</button>
+      </div>
+      <div class="cal-grid" id="cal-grid"></div>
+      <div class="cal-upcoming">
+        <div class="hg-ch" style="margin:22px 0 12px">Ближайшие события</div>
+        <div id="cal-upcoming"></div>
+      </div>
+    </div>
+
+    <div id="calc">
+      <div class="sec-head">
+        <h2 class="sec-title">Калькулятор оффера</h2>
+        <div class="sec-sub">оклад, бонус, ДМС → сколько на руках. Сравните два предложения</div>
+      </div>
+      <div class="calc-grid">
+        <div class="calc-card">
+          <div class="calc-ch">Оффер А</div>
+          <label>Оклад в месяц, ₽</label>
+          <input id="ca-sal" type="text" inputmode="numeric" value="120 000" oninput="calcRender()">
+          <label>Бонус в месяц, ₽</label>
+          <input id="ca-bon" type="text" inputmode="numeric" value="20 000" oninput="calcRender()">
+          <label>ДМС в месяц, ₽</label>
+          <input id="ca-dms" type="text" inputmode="numeric" value="5 000" oninput="calcRender()">
+          <div class="calc-res">
+            <div><b id="ca-net">—</b><span>на руки в месяц</span></div>
+            <div><b id="ca-year">—</b><span>на руки в год</span></div>
+            <div><b id="ca-tax">—</b><span>НДФЛ удержан</span></div>
+          </div>
+        </div>
+        <div class="calc-card">
+          <div class="calc-ch">Оффер Б</div>
+          <label>Оклад в месяц, ₽</label>
+          <input id="cb-sal" type="text" inputmode="numeric" value="150 000" oninput="calcRender()">
+          <label>Бонус в месяц, ₽</label>
+          <input id="cb-bon" type="text" inputmode="numeric" value="0" oninput="calcRender()">
+          <label>ДМС в месяц, ₽</label>
+          <input id="cb-dms" type="text" inputmode="numeric" value="8 000" oninput="calcRender()">
+          <div class="calc-res">
+            <div><b id="cb-net">—</b><span>на руки в месяц</span></div>
+            <div><b id="cb-year">—</b><span>на руки в год</span></div>
+            <div><b id="cb-tax">—</b><span>НДФЛ удержан</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="calc-delta">
+        <span>Разница между офферами:</span>
+        <b class="calc-delta-val pos" id="calc-delta">—</b>
+        <span id="calc-delta-note"></span>
+      </div>
+    </div>
+
+    <div id="arch">
+      <div class="sec-head">
+        <h2 class="sec-title">Архив</h2>
+        <div class="sec-sub">удалённое хранится 30 дней</div>
+        <button class="btn btn-ghost" onclick="archEmpty()">Очистить архив</button>
+      </div>
+      <div id="arch-list"></div>
     </div>
 
     <div id="dash">
@@ -781,7 +1017,7 @@ body.compact .h-stat{padding:10px 16px}
         <button class="btn btn-dash" onclick="fillSample()">Заполнить примером</button>
         <button class="btn btn-ghost" onclick="showResult()">
           <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-          Ответ ИИ
+          Пример результата
         </button>
         <button class="btn btn-white" id="cpy" onclick="copyP(this)">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
@@ -792,8 +1028,31 @@ body.compact .h-stat{padding:10px 16px}
 
     <div class="m-body">
       <div class="ws-col">
-        <div id="ws-fields"></div>
-        <div id="ws-tpl"></div>
+        <div class="ws-modes">
+          <button class="ws-mode on" id="mode-tpl" onclick="wsMode('tpl')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            По шаблону
+          </button>
+          <button class="ws-mode" id="mode-free" onclick="wsMode('free')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+            Свободное описание
+          </button>
+        </div>
+        <div id="ws-tpl-mode">
+          <div id="ws-fields"></div>
+          <div id="ws-tpl"></div>
+        </div>
+        <div id="ws-free-mode" style="display:none">
+          <div class="free-box">
+            <label>Опишите документ своими словами</label>
+            <textarea id="free-in" placeholder="Например: нужно письмо кандидату, который просит перенести собеседование на следующую неделю. Подтвердить, предложить два слота, сохранить интерес."></textarea>
+            <button class="btn btn-white" id="btn-free" onclick="freeCreate()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+              Создать документ
+            </button>
+            <div class="free-note">ИИ напишет документ с нуля по вашему описанию. Требуется API-ключ в настройках.</div>
+          </div>
+        </div>
         <div class="ai-row">
           <span class="lbl">Открыть в</span>
           <button class="ai-b" onclick="openAI('https://chat.openai.com/')">ChatGPT →</button>
@@ -802,8 +1061,28 @@ body.compact .h-stat{padding:10px 16px}
         </div>
       </div>
       <aside class="result">
-        <div class="res-head"><span class="rt">Готовый текст</span><span class="hint">обновляется при вводе</span></div>
-        <div id="pv"></div>
+        <div class="res-head">
+          <div class="res-tabs">
+            <button class="res-tab on" id="tab-doc" onclick="switchTab('doc')">Документ</button>
+            <button class="res-tab" id="tab-prompt" onclick="switchTab('prompt')">Промт</button>
+          </div>
+          <span class="hint" id="res-hint">готов к скачиванию</span>
+        </div>
+        <div class="pv-pane" id="pane-doc">
+          <div id="pv-doc" class="pv-doc"></div>
+          <div class="doc-dl">
+            <button class="btn btn-white" id="btn-improve" onclick="improveDoc()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M15 4V2M15 16v-2M8 9h2M20 9h2M17.8 11.8L19 13M17.8 6.2L19 5M12.2 6.2L11 5M12.2 11.8L11 13"/><path d="M15 9h0"/><path d="M3 21l9-9"/></svg>&nbsp;Доработать</button>
+            <button class="btn btn-white" onclick="dlDoc('doc')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Скачать .doc
+            </button>
+            <button class="btn btn-ghost" onclick="dlDoc('txt')">.txt</button>
+            <button class="btn btn-ghost" onclick="copyDoc()">Копировать текст</button>
+          </div>
+        </div>
+        <div class="pv-pane" id="pane-prompt" style="display:none">
+          <div id="pv"></div>
+        </div>
         <div class="res-foot">
           <div class="res-cta"><b>Понравилось демо?</b> Соберём комплект под ваши вакансии за 5–7 дней.</div>
           <button class="btn btn-white" onclick="tgHR()">Обсудить пилот в Telegram</button>
@@ -845,10 +1124,15 @@ body.compact .h-stat{padding:10px 16px}
     <div class="set-ri"><b>Telegram</b><span>Уведомления о готовых документах</span></div>
     <span class="set-sw"><i></i></span>
   </div>
+  <div class="set-sec">Доработка документов</div>
+  <div class="set-aikey">
+    <input type="password" id="ai-key" placeholder="OpenAI API ключ (sk-...)" onchange="saveAIKey(this)">
+    <div class="set-note" style="text-align:left">Ключ хранится только в вашем браузере. Модель — из переключателя в чате. Без ключа кабинет работает на шаблонах, доработка не потребуется для базовых задач.</div>
+  </div>
   <div class="set-sec">Данные</div>
   <div class="set-row set-danger" id="set-clear" onclick="clearMyData()">
     <div class="set-ri"><b>Очистить мои данные</b><span>Заметки, дашборд, доска, шаблоны — всё удалится</span></div>
-    <span class="set-danger-ic">🗑</span>
+    <span class="set-danger-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span>
   </div>
   <div class="set-ver">Promptarium · демо-набор · сборка 03.12 №3</div>
 </div></div>
@@ -977,6 +1261,9 @@ function renderSide(){
   document.getElementById('side').innerHTML=
     '<div class="side-item" id="si-home" onclick="showHomeView()"><span class="si-ic"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span><span class="si-t">Главная</span></div>'
     +'<div class="side-item" id="si-dash" onclick="showDash()"><span class="si-ic"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span><span class="si-t">Дашборд</span></div>'
+    +'<div class="side-item" id="si-cal" onclick="showCal()"><span class="si-ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span><span class="si-t">Календарь</span></div>'
+    +'<div class="side-item" id="si-calc" onclick="showCalc()"><span class="si-ic"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="18"/><line x1="8" y1="18" x2="12" y2="18"/></svg></span><span class="si-t">Калькулятор оффера</span></div>'
+    +'<div class="side-item" id="si-arch" onclick="showArch()"><span class="si-ic"><svg viewBox="0 0 24 24"><polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/></svg></span><span class="si-t">Архив</span></div>'
     +'<div class="side-item" id="si-ai" onclick="showAI()"><span class="si-ic"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span><span class="si-t">AI</span></div>'
     +cats.map(function(cat){
       const ic=(CATICONS&&CATICONS[cat])||'';
@@ -989,6 +1276,9 @@ function view(v){
   var sec=document.getElementById('section');if(sec)sec.style.display=v==='section'?'block':'none';
   var d=document.getElementById('dash');if(d)d.style.display=v==='dash'?'block':'none';
   var ai=document.getElementById('ai');if(ai)ai.style.display=v==='ai'?'flex':'none';
+  var cal=document.getElementById('cal');if(cal)cal.style.display=v==='cal'?'block':'none';
+  var c2=document.getElementById('calc');if(c2)c2.style.display=v==='calc'?'block':'none';
+  var ar=document.getElementById('arch');if(ar)ar.style.display=v==='arch'?'block':'none';
   var mh=document.querySelector('.m-head');if(mh)mh.style.display=v==='doc'?'flex':'none';
   var mb=document.querySelector('.m-body');if(mb)mb.style.display=v==='doc'?'grid':'none';
   if(v!=='doc'){try{history.replaceState(null,'',location.pathname);}catch(e){}document.title='Promptarium — HR-комплект';}
@@ -1030,6 +1320,419 @@ window.renderHomeDocs=function(){
   var tip=document.getElementById('hg-tip');
   if(tip)tip.textContent=HG_TIPS[new Date().getDate()%HG_TIPS.length];
 };
+
+
+/* ===== ДВА РЕЖИМА ===== */
+window._wsMode='tpl';
+window.wsMode=function(m){
+  window._wsMode=m;
+  document.getElementById('mode-tpl').classList.toggle('on',m==='tpl');
+  document.getElementById('mode-free').classList.toggle('on',m==='free');
+  document.getElementById('ws-tpl-mode').style.display=m==='tpl'?'block':'none';
+  document.getElementById('ws-free-mode').style.display=m==='free'?'block':'none';
+  if(m==='tpl'){upd();}
+  else{
+    var el=document.getElementById('free-in');
+    if(el){try{el.value=localStorage.getItem('prm_free_'+(currentUser()||'guest'))||'';}catch(e){}setTimeout(function(){el.focus();},120);}
+  }
+};
+function hiddenFreePrompt(desc){
+  var kb=buildKB();
+  var kbBlock=kb?('БАЗА ДОКУМЕНТОВ КОМПАНИИ — образцы стиля, структуры и уровня качества. Опирайся на них: опиши так же конкретно и по-деловому. Не копируй текст, копируй подход:\n'+kb+'\n\n'):'';
+  return 'Ты — senior-эксперт по деловым документам (15 лет практики). Создай ГОТОВЫЙ документ по описанию пользователя ниже.\n'+kbBlock;
+    +'ПРАВИЛА:\n'
+    +'1. Реальный документ, который можно отправить сразу: без пояснений, кавычек и комментариев.\n'
+    +'2. Если не хватает данных (имена, даты, суммы) — используй реалистичные стандартные формулировки без плейсхолдеров, не задавай вопросов.\n'
+    +'3. Структура документа соответствует типу: письмо — с обращением и подписью, вакансия — с разделами задач и условий.\n'
+    +'4. Стиль: уверенный деловой русский, короткие предложения, как в примерах базы выше. Без канцелярита и ИИ-штампов («в современном мире», «команда профессионалов»).\n'
+    +'5. Вывести ТОЛЬКО текст документа.\n\n'
+    +'ОПИСАНИЕ ПОЛЬЗОВАТЕЛЯ:\n'+desc;
+}
+window.freeCreate=function(){
+  var el=document.getElementById('free-in');
+  var v=(el.value||'').trim();
+  if(!v){notify('Опишите, какой документ нужен');return;}
+  try{localStorage.setItem('prm_free_'+(currentUser()||'guest'),v);}catch(e){}
+  var key=aiKey();
+  if(!key){notify('Добавьте API-ключ в настройках (аватарка → Доработка документов)');try{openSettings();}catch(e){}return;}
+  var btn=document.getElementById('btn-free');
+  if(btn){btn.disabled=true;btn.textContent='Создаём…';}
+  switchTab('doc');
+  var pane=document.getElementById('pv-doc');
+  if(pane)pane.innerHTML='<div class="pv-doc-hint"><span class="ai-dots"><i></i><i></i><i></i></span>&nbsp;&nbsp;Создаём документ по вашему описанию…</div>';
+  var modelMap={lite:'gpt-4o-mini',std:'gpt-4o',pro:'gpt-4o'};
+  fetch('https://api.openai.com/v1/chat/completions',{
+    method:'POST',
+    headers:{'Content-Type':'application/json','Authorization':'Bearer '+key},
+    body:JSON.stringify({model:modelMap[window._aiModel||'std']||'gpt-4o',messages:[{role:'system',content:hiddenFreePrompt(v)},{role:'user',content:v}],temperature:0.7})
+  }).then(function(r){
+    if(!r.ok)return r.json().then(function(e){throw new Error(e.error&&e.error.message||('HTTP '+r.status));});
+    return r.json();
+  }).then(function(j){
+    var t=j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content?j.choices[0].message.content.trim():null;
+    if(!t)throw new Error('Пустой ответ');
+    if(pane)pane.textContent=t;
+    notify('Документ создан — скачивайте');
+  }).catch(function(e){
+    if(pane)pane.innerHTML='<div class="pv-doc-hint">Не получилось создать: '+(e.message||'ошибка связи')+'</div>';
+    notify('Ошибка: '+(e.message||'не удалось создать'));
+  }).finally(function(){
+    if(btn){btn.disabled=false;btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>&nbsp;Создать документ';}
+  });
+};
+
+
+/* ===== БАЗА ПРИМЕРОВ ДЛЯ ИИ ===== */
+function buildKB(){
+  var parts=[];
+  try{
+    if(window.RESULTS){
+      var names={vakans:'Вакансия',invite:'Приглашение',offer:'Оффер',otkaz:'Отказ',onboard:'Письмо перед первым днём'};
+      Object.keys(names).forEach(function(id){
+        if(window.RESULTS[id])parts.push('=== Пример: '+names[id]+' ===\n'+window.RESULTS[id]);
+      });
+    }
+  }catch(e){}
+  try{
+    var u=currentUser()||'guest';
+    if(typeof PROMPTS!=='undefined')PROMPTS.forEach(function(pp){
+      var t=localStorage.getItem('prm_tpl_'+pp.id+'_'+u);
+      if(t&&t.trim())parts.push('=== Шаблон пользователя: '+pp.title+' ===\n'+t.trim().slice(0,1200));
+    });
+  }catch(e){}
+  var kb=parts.join('\n\n');
+  if(kb.length>7000)kb=kb.slice(0,7000)+'\n…';
+  return kb;
+}
+
+/* ===== ГЕНЕРАТОР ГОТОВЫХ ДОКУМЕНТОВ ===== */
+function docVals(){
+  var v={};
+  if(!cur)return v;
+  cur.vars.forEach(function(n){var el=document.getElementById('vv-'+n);v[n]=el&&el.value?el.value.trim():'';});
+  return v;
+}
+function docList(txt){
+  if(!txt)return '';
+  return txt.split(/[,;]+/).map(function(x){return x.trim();}).filter(Boolean).map(function(x){return '— '+x;}).join('\n');
+}
+window.DOCS={
+vakans:function(v){return (v['должность']||'[должность]').toUpperCase()+'\n\n'
++ 'Мы ищем '+(v['должность']||'специалиста')+' — '+(v['миссия команды']||'который усилит нашу команду')+'.\n\n'
++ 'Чем предстоит заниматься:\n'+docList(v['задачи'])+'\n\n'
++ 'Что точно нужно уметь:\n'+docList(v['обязательные навыки'])+'\n\n'
++ 'Условия:\n'+docList(v['условия'])+'\n\n'
++ 'Отбор: короткий созвон → рабочее задание → встреча с командой. Решение и обратную связь даём в течение трёх дней после каждого этапа.';},
+invite:function(v){return 'Тема: собеседование — '+(v['должность']||'вакансия')+'\n\n'
++(v['кандидат']||'Здравствуйте')+'!\n\n'
++'Приглашаем вас на собеседование по позиции «'+(v['должность']||'')+'».\n\n'
++'Формат: '+(v['формат собеседования']||'онлайн, 30–40 минут')+'.\n'
++'Время: '+(v['дата и время']||'предложите, пожалуйста, удобные слоты')+'.\n\n'
++'Если время не подходит — предложите свой вариант, подстроимся.\n\n'
++'С уважением,\n'+(v['контакт']||'[ваше имя, контакт]');},
+offer:function(v){return 'Тема: предложение о работе — '+(v['должность']||'')+'\n\n'
++(v['кандидат']||'Здравствуйте')+'!\n\n'
++'Рады сделать вам предложение о работе.'+(v['личная деталь']?' Помним наш разговор: '+v['личная деталь']+'.':'')+'\n\n'
++'Пакет:\n— Должность: '+(v['должность']||'')+'\n— Условия: '+(v['зарплата']||'')+'\n— Старт: '+(v['дата выхода']||'')+'\n\n'
++'Следующие шаги: ответ в течение нескольких дней, условия обсуждаемы.\n\n'
++'Контакт для вопросов: '+(v['контакт']||'')+'\n\n'
++'Будем рады работать вместе.';},
+otkaz:function(v){return 'Тема: ответ по позиции '+(v['должность']||'')+'\n\n'
++(v['кандидат']||'Здравствуйте')+'!\n\n'
++'Спасибо за время и за разговор — мы внимательно всё обсудили.\n\n'
++'Честно: сейчас решение не в вашу пользу. '+(v['причина отказа']||'Мы выбрали кандидата с более точным попаданием в профиль.')+'\n\n'
++'Что мы отметили: '+(v['что понравилось']||'сильная мотивация и грамотные ответы')+'. Мы продолжаем расти и открываем позиции каждый квартал — если интересно, напишу первой, когда появится подходящая роль.\n\n'
++'Успехов в поиске!\n'+(v['контакт']||'');},
+onboard:function(v){return 'До встречи '+(v['дата выхода']||'')+'!\n\n'
++(v['кандидат']||'Здравствуйте')+'! Собрали всё для вашего первого дня.\n\n'
++'Когда и где: '+(v['дата выхода']||'')+'. '+(v['адрес офиса']||'')+'\n\n'
++'Что взять с собой:\n'+docList(v['что взять с собой'])+'\n\n'
++'Любой вопрос — пишите или звоните: '+(v['контакт']||'')+'. Глупых вопросов не бывает.\n\n'
++'Ждём вас! Команда уже в курсе и рада.';}
+};
+window.genDoc=function(){
+  if(!cur)return '';
+  var v=docVals();
+  var miss=cur.vars.some(function(n){return !v[n];});
+  if(miss)return null;
+  return (window.DOCS[cur.id]||function(){return null;})(v);
+};
+
+
+/* ===== вкладки + скачивание документа ===== */
+window._tab='doc';
+window.switchTab=function(t){
+  window._tab=t;
+  document.getElementById('tab-doc').classList.toggle('on',t==='doc');
+  document.getElementById('tab-prompt').classList.toggle('on',t==='prompt');
+  document.getElementById('pane-doc').style.display=t==='doc'?'flex':'none';
+  document.getElementById('pane-prompt').style.display=t==='prompt'?'flex':'none';
+  var h=document.getElementById('res-hint');if(h)h.textContent=t==='doc'?'готов к скачиванию':'обновляется при вводе';
+  if(t==='doc')renderDocPane();
+};
+function renderDocPane(){
+  var el=document.getElementById('pv-doc');if(!el)return;
+  var d=genDoc();
+  if(d===null){el.innerHTML='<div class="pv-doc-hint">Заполните все поля слева — документ соберётся здесь автоматически, без ChatGPT.\n\nСкачайте его файлом .doc (открывается в Word) или .txt.</div>';}
+  else{el.textContent=d;}
+}
+var _updOld=window.upd;
+window.upd=function(){_updOld();renderDocPane();};
+window.dlDoc=function(fmt){
+  var d=genDoc();
+  if(d===null){notify('Заполните все поля — документ соберётся автоматически');return;}
+  var name=(cur?cur.title:'документ').replace(/[^\w\u0400-\u04FF ]+/g,'').trim()||'документ';
+  var blob, mime, ext;
+  if(fmt==='doc'){
+    var html='<html xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><style>body{font-family:Calibri,Arial;font-size:12pt;line-height:1.5;white-space:pre-wrap;}</style></head><body>'+esc(d)+'</body></html>';
+    blob=new Blob(['\ufeff'+html],{type:'application/msword'});
+    ext='doc';
+  }else{
+    blob=new Blob(['\ufeff'+d],{type:'text/plain;charset=utf-8'});
+    ext='txt';
+  }
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download=name+'.'+ext;
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},400);
+  notify(fmt==='doc'?'Документ Word сохранён':'.txt сохранён');
+};
+window.copyDoc=function(){
+  var d=genDoc();
+  if(d===null){notify('Заполните все поля — документ соберётся автоматически');return;}
+  navigator.clipboard.writeText(d).then(function(){notify('Текст документа скопирован');});
+};
+
+
+/* ===== ИИ ВНУТРИ ИНТЕРФЕЙСА ===== */
+function aiKey(){try{return localStorage.getItem('prm_aikey_'+(currentUser()||'guest'))||'';}catch(e){return '';}}
+window.saveAIKey=function(el){
+  try{localStorage.setItem('prm_aikey_'+(currentUser()||'guest'),(el.value||'').trim());}catch(e){}
+  notify('API ключ сохранён в вашем браузере');
+};
+window.improveDoc=function(){
+  var d=genDoc();
+  if(d===null){notify('Заполните все поля — сначала соберём документ');return;}
+  var key=aiKey();
+  if(!key){notify('Добавьте API-ключ в настройках (аватарка → Доработка документов)');try{openSettings();}catch(e){}return;}
+  var pane=document.getElementById('pv-doc');
+  var btn=document.getElementById('btn-improve');
+  if(btn){btn.disabled=true;btn.textContent='Дорабатываем…';}
+  if(pane)pane.innerHTML='<div class="pv-doc-hint"><span class="ai-dots"><i></i><i></i><i></i></span>&nbsp;&nbsp;Дорабатываем документ…</div>';
+  var modelMap={lite:'gpt-4o-mini',std:'gpt-4o',pro:'gpt-4o'};
+  var model=modelMap[window._aiModel||'std']||'gpt-4o';
+  var sys=hiddenPrompt(cur.id,d);
+  fetch('https://api.openai.com/v1/chat/completions',{
+    method:'POST',
+    headers:{'Content-Type':'application/json','Authorization':'Bearer '+key},
+    body:JSON.stringify({model:model,messages:[{role:'system',content:sys},{role:'user',content:d}],temperature:0.7})
+  }).then(function(r){
+    if(!r.ok)return r.json().then(function(e){throw new Error(e.error&&e.error.message||('HTTP '+r.status));});
+    return r.json();
+  }).then(function(j){
+    var t=j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content?j.choices[0].message.content.trim():null;
+    if(!t)throw new Error('Пустой ответ модели');
+    if(pane)pane.textContent=t;
+    notify('Готово — документ доработан, скачивайте');
+  }).catch(function(e){
+    if(pane)pane.textContent=d;
+    notify('Ошибка: '+(e.message||'не удалось связаться с ИИ'));
+  }).finally(function(){
+    if(btn){btn.disabled=false;btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M15 4V2M15 16v-2M8 9h2M20 9h2M17.8 11.8L19 13M17.8 6.2L19 5M12.2 6.2L11 5M12.2 11.8L11 13"/><path d="M15 9h0"/><path d="M3 21l9-9"/></svg>&nbsp;Доработать документ';}
+  });
+};
+
+
+/* ===== СКРЫТЫЕ ПРОМТЫ (не отображаются в интерфейсе) ===== */
+function hiddenPrompt(id,doc){
+  var base='Ты — senior-эксперт по деловым документам (15 лет практики, тысячи документов). '
+    +'Перепиши документ ниже так, чтобы он выглядел как настоящий, готовый к отправке документ реальной компании. '
+    +'СТРОГИЕ ПРАВИЛА:\n'
+    +'1. НЕ менять структуру: порядок разделов, заголовки и списки сохранить точно.\n'
+    +'2. НЕ менять и НЕ удалять факты: имена, должности, суммы, даты, адреса, телефоны — дословно, символ в символ.\n'
+    +'3. НЕ добавлять новые факты, цифры, обещания и разделы, которых нет в исходнике.\n'
+    +'4. НЕ использовать плейсхолдеры вида [указать], «___», «тут будет».\n'
+    +'5. Убрать канцелярит и ИИ-штампы: «в современном мире», «команда профессионалов», «динамично развивающийся», «мы рады предложить», восклицания, лишние эпитеты.\n'
+    +'6. Стиль: уверенный деловой русский, короткие предложения, конкретика вместо оценок.\n'
+    +'7. Вывести ТОЛЬКО готовый текст документа — без пояснений, комментариев и кавычек.\n\n';
+  var type={
+    vakans:'Документ — описание вакансии. Сделай его продающим: задачи — глаголами с результатом, условия — честно и конкретно. Без «молодого дружного коллектива» и «зарплаты по результатам собеседования».',
+    invite:'Документ — приглашение на собеседование. Коротко, тепло, по-человечески. Обязательно оставить оба варианта времени и контакт для подтверждения. Без «будем рады видеть».',
+    offer:'Документ — оффер. Твёрдый и уважительный: пакет условий списком, персональная деталь — первой строкой. Без давления и канцелярита.',
+    otkaz:'Документ — отказ кандидату. Сохрани структуру: благодарность → причина → что понравилось → мост на будущее. Тон: спокойный, уважительный, без утешений.',
+    onboard:'Документ — письмо перед первым днём. Сохрани всю логистику (время, адрес, документы, контакт) дословно. Тон: заботливый, но без сюсюканья.'
+  };
+  return base+(type[id]||'Сделай документ безупречным.');
+}
+
+
+/* ===== КАЛЕНДАРЬ ===== */
+function calKey(){return 'prm_cal_'+(currentUser()||'guest');}
+function calSeed(){
+  var t=new Date();var iso=function(d){return d.toISOString().slice(0,10);};
+  var a=new Date(t);a.setDate(t.getDate()+1);
+  var b=new Date(t);b.setDate(t.getDate()+3);
+  var c=new Date(t);c.setDate(t.getDate()-1);
+  return {items:[
+    {id:1,date:iso(c),time:'14:00',title:'Встреча с руководством: договориться о пилоте',type:'Встреча'},
+    {id:2,date:iso(a),time:'11:00',title:'Собеседование: Иванов, менеджер по продажам',type:'Собеседование'},
+    {id:3,date:iso(b),time:'17:30',title:'Дедлайн: собрать обратную связь кандидатов',type:'Дедлайн'}
+  ],next:4};
+}
+function calLoad(){try{var d=JSON.parse(localStorage.getItem(calKey())||'null');if(d&&d.items)return d;}catch(e){}var s=calSeed();try{localStorage.setItem(calKey(),JSON.stringify(s));}catch(e){}return s;}
+function calSave(){try{localStorage.setItem(calKey(),JSON.stringify(window._cal));}catch(e){}}
+var _calView=null;
+window.showCal=function(){
+  view('cal');
+  document.querySelectorAll('.side-item').forEach(function(el){el.classList.toggle('active',el.id==='si-cal');});
+  if(!_calView){var t=new Date();_calView={y:t.getFullYear(),m:t.getMonth()};}
+  window._cal=calLoad();
+  renderCal();
+};
+window.calNav=function(d){
+  _calView.m+=d;
+  if(_calView.m<0){_calView.m=11;_calView.y--;}
+  if(_calView.m>11){_calView.m=0;_calView.y++;}
+  renderCal();
+};
+window.calAdd=function(){
+  var dt=document.getElementById('cal-date'),tm=document.getElementById('cal-time'),
+      ti=document.getElementById('cal-title'),ty=document.getElementById('cal-type');
+  var date=dt.value,time=tm.value,title=(ti.value||'').trim(),type=ty.value;
+  if(!date||!title){notify('Укажите дату и название события');return;}
+  window._cal.items.push({id:window._cal.next++,date:date,time:time||'',title:title,type:type});
+  calSave();ti.value='';
+  _calView={y:parseInt(date.slice(0,4)),m:parseInt(date.slice(5,7))-1};
+  renderCal();
+  notify('Событие добавлено');
+};
+window.calDel=function(id){
+  var e=window._cal.items.find(function(x){return x.id===id;});
+  if(e)archPush('event',e);
+  window._cal.items=window._cal.items.filter(function(x){return x.id!==id;});
+  calSave();renderCal();
+};
+function renderCal(){
+  var y=_calView.y,m=_calView.m;
+  var months=['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
+  document.getElementById('cal-title-m').textContent=months[m]+' '+y;
+  var first=new Date(y,m,1).getDay();first=(first+6)%7;
+  var days=new Date(y,m+1,0).getDate();
+  var today=new Date();var tIso=today.toISOString().slice(0,10);
+  var byDate={};
+  window._cal.items.forEach(function(e){(byDate[e.date]=byDate[e.date]||[]).push(e);});
+  var cells='';
+  ['Пн','Вт','Ср','Чт','Пт','Сб','Вс'].forEach(function(w){cells+='<div class="cal-wd">'+w+'</div>';});
+  for(var i=0;i<first;i++)cells+='<div class="cal-day empty"></div>';
+  for(var d=1;d<=days;d++){
+    var iso=y+'-'+String(m+1).padStart(2,'0')+'-'+String(d).padStart(2,'0');
+    var evs=byDate[iso]||[];
+    cells+='<div class="cal-day'+(iso===tIso?' today':'')+(evs.length?' has':'')+'" onclick="calPick(\''+iso+'\')">'
+      +'<span class="cal-dn">'+d+'</span>'
+      +evs.slice(0,3).map(function(e){return '<span class="cal-ev t-'+e.type+'">'+esc(e.time?e.time+' ':'')+esc(e.title)+'</span>';}).join('')
+      +(evs.length>3?'<span class="cal-ev more">+'+(evs.length-3)+'</span>':'')
+      +'</div>';
+  }
+  document.getElementById('cal-grid').innerHTML=cells;
+  /* предстоящие */
+  var up=window._cal.items.filter(function(e){return e.date>=tIso;}).sort(function(a,b){return (a.date+a.time).localeCompare(b.date+b.time);}).slice(0,5);
+  document.getElementById('cal-upcoming').innerHTML=up.length?up.map(function(e){
+    return '<div class="cal-urow"><span class="cal-udate">'+e.date.slice(8,10)+'.'+e.date.slice(5,7)+'</span><span class="cal-utime">'+(e.time||'—')+'</span><span class="cal-utype">'+esc(e.type)+'</span><span class="cal-utitle">'+esc(e.title)+'</span><button class="cal-udel" onclick="calDel('+e.id+')">✕</button></div>';
+  }).join(''):'<div class="hg-empty">Предстоящих событий нет. Добавьте первое выше.</div>';
+}
+window.calPick=function(iso){
+  document.getElementById('cal-date').value=iso;
+  var t=document.getElementById('cal-title');if(t)t.focus();
+};
+
+
+/* ===== КАЛЬКУЛЯТОР ОФФЕРА ===== */
+window.showCalc=function(){
+  view('calc');
+  document.querySelectorAll('.side-item').forEach(function(el){el.classList.toggle('active',el.id==='si-calc');});
+  calcRender();
+};
+function calcNum(id,d){var el=document.getElementById(id);var v=parseFloat((el.value||'').replace(/\s/g,'').replace(',','.'));return isNaN(v)?d:v;}
+window.calcRender=function(){
+  [['a','ca-'],['b','cb-']].forEach(function(pair){
+    var sal=calcNum(pair[1]+'sal',pair[0]==='a'?120000:150000);
+    var bon=calcNum(pair[1]+'bon',pair[0]==='a'?20000:0);
+    var dms=calcNum(pair[1]+'dms',pair[0]==='a'?5000:8000);
+    var net=Math.round((sal+bon)*0.87)+dms;
+    var year=net*12;
+    document.getElementById(pair[1]+'net').textContent=net.toLocaleString('ru-RU')+' ₽';
+    document.getElementById(pair[1]+'year').textContent=year.toLocaleString('ru-RU')+' ₽';
+    document.getElementById(pair[1]+'tax').textContent=Math.round((sal+bon)*0.13).toLocaleString('ru-RU')+' ₽';
+  });
+  var na=Math.round((calcNum('ca-sal',120000)+calcNum('ca-bon',20000))*0.87)+calcNum('ca-dms',5000);
+  var nb=Math.round((calcNum('cb-sal',150000)+calcNum('cb-bon',0))*0.87)+calcNum('cb-dms',8000);
+  var d=na-nb;
+  var el=document.getElementById('calc-delta');
+  el.textContent=(d>=0?'+':'−')+Math.abs(d).toLocaleString('ru-RU')+' ₽/мес';
+  el.className='calc-delta-val '+(d>=0?'pos':'neg');
+  document.getElementById('calc-delta-note').textContent=d>=0?'Оффер А выгоднее':'Оффер Б выгоднее';
+};
+/* ===== АРХИВ ===== */
+function archKey(){return 'prm_arch_'+(currentUser()||'guest');}
+function archLoad(){try{return JSON.parse(localStorage.getItem(archKey())||'{"items":[]}');}catch(e){return {items:[]};}}
+function archSave(a){try{localStorage.setItem(archKey(),JSON.stringify(a));}catch(e){}}
+function archPush(type,data){
+  var a=archLoad();
+  a.items.unshift({id:Date.now()+Math.random(),type:type,date:new Date().toISOString(),data:data});
+  a.items=a.items.slice(0,50);
+  archSave(a);
+}
+window.showArch=function(){
+  view('arch');
+  document.querySelectorAll('.side-item').forEach(function(el){el.classList.toggle('active',el.id==='si-arch');});
+  var a=archLoad();
+  var cut=Date.now()-30*864e5;
+  var before=a.items.length;
+  a.items=a.items.filter(function(e){return new Date(e.date).getTime()>cut;});
+  if(a.items.length!==before)archSave(a);
+  window._arch=a;
+  renderArch();
+};
+function renderArch(){
+  var a=window._arch;
+  var names={note:'Заметка',board:'Карточка доски',event:'Событие календаря'};
+  document.getElementById('arch-list').innerHTML=a.items.length?a.items.map(function(e){
+    var d=new Date(e.date);
+    return '<div class="arch-row">'
+      +'<span class="arch-type">'+names[e.type]+'</span>'
+      +'<span class="arch-text">'+esc(e.data.title||e.data.text||'')+'</span>'
+      +'<span class="arch-date">'+d.toLocaleDateString('ru-RU')+'</span>'
+      +'<button class="btn btn-ghost arch-btn" onclick="archRestore(\''+e.id+'\')">Вернуть</button>'
+      +'</div>';
+  }).join(''):'<div class="hg-empty">Архив пуст. Удалённые заметки, карточки доски и события будут храниться здесь 30 дней.</div>';
+}
+window.archRestore=function(id){
+  var a=window._arch;
+  var e=a.items.find(function(x){return String(x.id)===String(id);});
+  if(!e)return;
+  var u=currentUser()||'guest';
+  if(e.type==='note'){var d=dashData();d.notes.unshift({t:e.data.title||e.data.text||'',done:false});dashSave(d);}
+  else if(e.type==='board'){var b=boardLoad();b.items.push({id:b.next++,type:'text',x:80,y:80,w:210,text:e.data.text||''});try{localStorage.setItem(boardKey(),JSON.stringify(b));}catch(err){}}
+  else if(e.type==='event'){var c=calLoad();c.items.push({id:c.next++,date:e.data.date,time:e.data.time||'',title:e.data.title||'',type:e.data.type||'Другое'});try{localStorage.setItem(calKey(),JSON.stringify(c));}catch(err){}}
+  a.items=a.items.filter(function(x){return String(x.id)!==String(id);});
+  archSave(a);window._arch=a;renderArch();
+  notify('Возвращено из архива');
+};
+window.archEmpty=function(){
+  if(!confirm('Очистить архив полностью? Вернуть будет нельзя.'))return;
+  window._arch={items:[]};archSave(window._arch);renderArch();notify('Архив очищен');
+};
+
+
+window.aiTask=function(t){
+  var el=document.getElementById('ai-in');
+  if(!el)return;
+  el.value=t;
+  el.focus();
+  try{el.setSelectionRange(el.value.length,el.value.length);}catch(e){}
+};
+
 /* ===== AI-ЧАТ (демо) ===== */
 var aiGreeted=false;
 
@@ -1154,6 +1857,8 @@ window.boardItemClick=function(id){
 window.boardDel=function(id,ev){
   if(ev){ev.stopPropagation();}
   var b=window._board;
+  var it=b.items.find(function(i){return i.id===id;});
+  if(it)archPush('board',{text:it.text});
   b.items=b.items.filter(function(i){return i.id!==id;});
   b.arrows=b.arrows.filter(function(a){return a.from!==id&&a.to!==id;});
   boardSave();renderBoard();
@@ -1355,7 +2060,9 @@ window.dashNoteToggle=function(i){
   var d=dashData();if(d.notes[i]){d.notes[i].done=!d.notes[i].done;dashSave(d);renderNotes(d);}
 };
 window.dashNoteDel=function(i){
-  var d=dashData();d.notes.splice(i,1);dashSave(d);renderNotes(d);
+  var d=dashData();var n=d.notes[i];
+  if(n)archPush('note',{title:n.t});
+  d.notes.splice(i,1);dashSave(d);renderNotes(d);
 };
 function renderDash(){
   var d=dashData();
@@ -1390,18 +2097,22 @@ function renderFunnel(d){
   var f=d.funnel;
   function pct(a,b){return b?Math.round(a/b*100):0;}
   var rows=[
-    ['Отклики',f.applied,f.applied,100],
-    ['Собеседования',f.interview,f.applied,pct(f.interview,f.applied)],
-    ['Офферы',f.offer,f.applied,pct(f.offer,f.applied)],
-    ['Выходы',f.hired,f.applied,pct(f.hired,f.applied)]
+    {k:'applied',n:'Отклики',v:f.applied,max:300},
+    {k:'interview',n:'Собеседования',v:f.interview,max:Math.max(f.applied,10)},
+    {k:'offer',n:'Офферы',v:f.offer,max:Math.max(f.interview,10)},
+    {k:'hired',n:'Выходы',v:f.hired,max:Math.max(f.offer,5)}
   ];
   document.getElementById('d-funnel').innerHTML=rows.map(function(r,i){
-    var conv=i>0?'<span class="d-fconv">'+r[3]+'% от откликов</span>':'';
-    return '<div class="d-frow"><div class="d-finfo"><span class="d-fname">'+r[0]+'</span>'+conv+'</div>'
-      +'<div class="d-ftrack"><i style="width:'+Math.max(4,r[3])+'%"></i></div>'
-      +'<input class="d-finput" type="number" min="0" value="'+r[1]+'" onchange="dashFunnel(\''+['applied','interview','offer','hired'][i]+'\',this.value)"></div>';
-  }).join('')+'<div class="d-fnote">Меняйте цифры: конверсии пересчитаются. Так это будет выглядеть с данными вашего агентства.</div>';
+    var conv=i>0?'<span class="d-fconv">'+pct(r.v,rows[0].v)+'% от откликов</span>':'';
+    return '<div class="d-frow">'
+      +'<div class="d-finfo"><span class="d-fname">'+r.n+'</span>'+conv+'<span class="d-fval" id="fv-'+r.k+'">'+r.v+'</span></div>'
+      +'<input class="d-frange" type="range" min="0" max="'+r.max+'" value="'+r.v+'" oninput="funnelSlide(\''+r.k+'\',this)" onchange="dashFunnel(\''+r.k+'\',this.value)">'
+      +'</div>';
+  }).join('')+'<div class="d-fnote">Двигайте ползунки — конверсии пересчитаются. Так воронка будет выглядеть с данными вашего агентства.</div>';
 }
+window.funnelSlide=function(k,el){
+  var v=document.getElementById('fv-'+k);if(v)v.textContent=el.value;
+};
 function renderNotes(d){
   document.getElementById('d-notes').innerHTML=d.notes.map(function(n,i){
     return '<div class="d-note'+(n.done?' done':'')+'" onclick="dashNoteToggle('+i+')"><span class="d-ncheck">'+(n.done?'✓':'')+'</span><span class="d-ntext">'+esc(n.t)+'</span><button class="d-ndel" onclick="event.stopPropagation();dashNoteDel('+i+')">✕</button></div>';
@@ -1481,6 +2192,7 @@ window.openP=function(id){
     +'<div class="tbody"><div class="tn">Вставьте пример вашего документа или загрузите .txt: результат сохранит его структуру, реквизиты и стиль.</div>'
     +'<textarea id="tpl-tx" placeholder="Вставьте сюда текст вашего типового документа…" oninput="saveTpl()">'+esc(cur.tpl||'')+'</textarea>'
     +'<div class="trow"><span class="tpl-samp" onclick="loadSampleTpl()">вставить пример</span><label class="tpl-file">Загрузить .txt<input type="file" accept=".txt,.md" style="display:none" onchange="loadTplFile(this)"></label><span class="tpl-badge">шаблон прикреплён</span></div></div></div>';
+  switchTab('doc');
   upd();
 };
 window.activeSide=function(id){document.querySelectorAll('.side-item').forEach(function(el){el.classList.toggle('active',el.id==='si-'+id);});};
@@ -1660,6 +2372,7 @@ renderSide();
 "otkaz": "Тема: Ответ по позиции менеджера по продажам B2B\n\nПавел, здравствуйте!\n\nСпасибо за время на интервью и за тестовое — мы внимательно всё обсудили.\n\nЧестно: сейчас решение — не в вашу пользу. Мы выбрали кандидата с опытом продаж именно промышленного оборудования, а ваш сильный опыт — из смежной отрасли.\n\nПри этом две вещи мы отметили и запомним: сильную работу с возражениями на кейсе и честный разбор провальной сделки с выводами. Так делают немногие.\n\nМы продолжаем расти и открываем позиции каждый квартал — в т.ч. там, где смежный опыт будет плюсом. Если интересно, я напишу первой, когда появится подходящая роль.\n\nЕсли хотите развёрнутый фидбек по собеседованию — договоримся на 15-минутный звонок: +7 ___ ___-__-__ (Ольга).\n\nУспехов в поиске — уверены, он быстро закончится.",
 "onboard": "Тема: До встречи 15 декабря! Всё для первого дня\n\nДмитрий, привет!\n\nДо вашего выхода осталось немного — собрали всё в одном письме, чтобы ничего не пришлось гадать.\n\nКогда и где\n15 декабря, 10:00. Офис: ул. Ленина, 24, офис 305 (3 этаж). Домофон 305 — я открою с 9:50, если подойдёте раньше.\n\nЧто взять с собой\n— паспорт\n— ИНН\n— СНИЛС\n— фото 3×4\n\nДокументы об образовании можно не таскать — пришлите сканами заранее, оформим всё к вашему приходу.\n\nКак пройдёт первый день\n10:00 — встречаю у входа, кофе\n10:30 — экскурсия по офису\n11:00 — вводный курс: продукт, процессы, люди\n13:00 — обед с командой продаж (наша забота)\n14:00 — знакомство с ключевыми людьми\n15:00 — рабочее место уже настроено: почта, CRM, доступы\n\nГлупых вопросов не бывает. Любой вопрос — пишите или звоните: +7 ___ ___-__-__ (Ольга). Отвечаю быстро, даже в выходные.\n\nЖдём вас! Команда уже в курсе и рада."
 };
+  try{window.RESULTS=RESULTS;}catch(e){}
   let t0=0;
   const _openP3=window.openP;
   window.openP=function(id){t0=Date.now();_openP3(id)};
@@ -1752,6 +2465,7 @@ window.openSettings=function(){
   document.getElementById('set-nemail').classList.toggle('on',getSet('nemail',true));
   document.getElementById('set-ntg').classList.toggle('on',getSet('ntg',false));
   var cd=document.getElementById('set-clear');if(cd)cd.style.display=u?'flex':'none';
+  var ak=document.getElementById('ai-key');if(ak)ak.value=aiKey();
   document.getElementById('m-set').classList.add('open');
   document.body.style.overflow='hidden';
 };
